@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "candidateName": "Jane Doe",
+    "candidateEmail": "jane.doe@example.com",
+    "interviewers": ["John Smith", "Alice Johnson"],
+    "schedule": "2026-07-09T16:00:00Z"
+  },
+  "events": [
+    {
+      "type": "PARTICIPANT_JOIN",
+      "timestamp": 1000,
+      "data": {
+        "participantId": "p1",
+        "displayName": "John Smith"
+      }
+    },
+    {
+      "type": "PARTICIPANT_JOIN",
+      "timestamp": 2000,
+      "data": {
+        "participantId": "p2",
+        "displayName": "Alice Johnson"
+      }
+    },
+    {
+      "type": "PARTICIPANT_JOIN",
+      "timestamp": 5000,
+      "data": {
+        "participantId": "p3",
+        "displayName": "MacBook Pro"
+      }
+    },
+    {
+      "type": "WEBCAM_TOGGLE",
+      "timestamp": 6000,
+      "data": {
+        "participantId": "p3",
+        "status": "on"
+      }
+    },
+    {
+      "type": "WEBCAM_TOGGLE",
+      "timestamp": 7000,
+      "data": {
+        "participantId": "p1",
+        "status": "on"
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 9000,
+      "data": {
+        "participantId": "p1",
+        "isSpeaking": true
+      }
+    },
+    {
+      "type": "TRANSCRIPT_LINE",
+      "timestamp": 9000,
+      "data": {
+        "participantId": "p1",
+        "text": "Hello and welcome. Jane, is that you joining from MacBook Pro?",
+        "durationMs": 4000
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 13000,
+      "data": {
+        "participantId": "p1",
+        "isSpeaking": false
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 14000,
+      "data": {
+        "participantId": "p3",
+        "isSpeaking": true
+      }
+    },
+    {
+      "type": "TRANSCRIPT_LINE",
+      "timestamp": 14000,
+      "data": {
+        "participantId": "p3",
+        "text": "Yes, hi! Sorry, I'm using my laptop and it defaulted to the model name. Let me change my display name.",
+        "durationMs": 6000
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 20000,
+      "data": {
+        "participantId": "p3",
+        "isSpeaking": false
+      }
+    },
+    {
+      "type": "DISPLAY_NAME_CHANGE",
+      "timestamp": 21000,
+      "data": {
+        "participantId": "p3",
+        "oldName": "MacBook Pro",
+        "newName": "Jane Doe"
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 22000,
+      "data": {
+        "participantId": "p1",
+        "isSpeaking": true
+      }
+    },
+    {
+      "type": "TRANSCRIPT_LINE",
+      "timestamp": 22000,
+      "data": {
+        "participantId": "p1",
+        "text": "No worries, Jane. Thanks for updating it. Let's get started with the interview.",
+        "durationMs": 4000
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 26000,
+      "data": {
+        "participantId": "p1",
+        "isSpeaking": false
+      }
+    }
+  ]
+}

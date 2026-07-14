@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "candidateName": "David Green",
+    "candidateEmail": "david.green@example.com",
+    "interviewers": ["Alice Smith", "Bob Wilson"],
+    "schedule": "2026-07-09T18:00:00Z"
+  },
+  "events": [
+    {
+      "type": "PARTICIPANT_JOIN",
+      "timestamp": 1000,
+      "data": {
+        "participantId": "p1",
+        "displayName": "Alice Smith"
+      }
+    },
+    {
+      "type": "PARTICIPANT_JOIN",
+      "timestamp": 2000,
+      "data": {
+        "participantId": "p2",
+        "displayName": "Bob Wilson"
+      }
+    },
+    {
+      "type": "PARTICIPANT_JOIN",
+      "timestamp": 3000,
+      "data": {
+        "participantId": "p3",
+        "displayName": "David Green"
+      }
+    },
+    {
+      "type": "PARTICIPANT_JOIN",
+      "timestamp": 4000,
+      "data": {
+        "participantId": "p4",
+        "displayName": "Observer 1"
+      }
+    },
+    {
+      "type": "PARTICIPANT_JOIN",
+      "timestamp": 5000,
+      "data": {
+        "participantId": "p5",
+        "displayName": "QA Watcher"
+      }
+    },
+    {
+      "type": "WEBCAM_TOGGLE",
+      "timestamp": 6000,
+      "data": {
+        "participantId": "p1",
+        "status": "on"
+      }
+    },
+    {
+      "type": "WEBCAM_TOGGLE",
+      "timestamp": 7000,
+      "data": {
+        "participantId": "p3",
+        "status": "on"
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 8000,
+      "data": {
+        "participantId": "p1",
+        "isSpeaking": true
+      }
+    },
+    {
+      "type": "TRANSCRIPT_LINE",
+      "timestamp": 8000,
+      "data": {
+        "participantId": "p1",
+        "text": "Hi David, thanks for joining. I'm Alice, and this is Bob. We also have a couple of observers on the call who will be silent.",
+        "durationMs": 6000
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 14000,
+      "data": {
+        "participantId": "p1",
+        "isSpeaking": false
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 15000,
+      "data": {
+        "participantId": "p3",
+        "isSpeaking": true
+      }
+    },
+    {
+      "type": "TRANSCRIPT_LINE",
+      "timestamp": 15000,
+      "data": {
+        "participantId": "p3",
+        "text": "Hello Alice, hello Bob. Glad to be here. Thanks for hosting.",
+        "durationMs": 4000
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 19000,
+      "data": {
+        "participantId": "p3",
+        "isSpeaking": false
+      }
+    }
+  ]
+}

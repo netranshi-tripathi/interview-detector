@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "candidateName": "Robert Miller",
+    "candidateEmail": "rob.miller@example.com",
+    "interviewers": ["Alice Smith"],
+    "schedule": "2026-07-09T17:00:00Z"
+  },
+  "events": [
+    {
+      "type": "PARTICIPANT_JOIN",
+      "timestamp": 1000,
+      "data": {
+        "participantId": "p1",
+        "displayName": "Alice Smith"
+      }
+    },
+    {
+      "type": "PARTICIPANT_JOIN",
+      "timestamp": 3000,
+      "data": {
+        "participantId": "p2",
+        "displayName": "Bobby M"
+      }
+    },
+    {
+      "type": "WEBCAM_TOGGLE",
+      "timestamp": 4000,
+      "data": {
+        "participantId": "p2",
+        "status": "on"
+      }
+    },
+    {
+      "type": "WEBCAM_TOGGLE",
+      "timestamp": 5000,
+      "data": {
+        "participantId": "p1",
+        "status": "on"
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 6000,
+      "data": {
+        "participantId": "p1",
+        "isSpeaking": true
+      }
+    },
+    {
+      "type": "TRANSCRIPT_LINE",
+      "timestamp": 6000,
+      "data": {
+        "participantId": "p1",
+        "text": "Hi Bobby, welcome. Are you Robert Miller?",
+        "durationMs": 3000
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 9000,
+      "data": {
+        "participantId": "p1",
+        "isSpeaking": false
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 10000,
+      "data": {
+        "participantId": "p2",
+        "isSpeaking": true
+      }
+    },
+    {
+      "type": "TRANSCRIPT_LINE",
+      "timestamp": 10000,
+      "data": {
+        "participantId": "p2",
+        "text": "Yes, hello Alice! Yes, I am Robert, but everyone calls me Bobby. My email is rob.miller@example.com.",
+        "durationMs": 7000
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 17000,
+      "data": {
+        "participantId": "p2",
+        "isSpeaking": false
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 18000,
+      "data": {
+        "participantId": "p1",
+        "isSpeaking": true
+      }
+    },
+    {
+      "type": "TRANSCRIPT_LINE",
+      "timestamp": 18000,
+      "data": {
+        "participantId": "p1",
+        "text": "Perfect, good to know. Let's start with your background.",
+        "durationMs": 4000
+      }
+    },
+    {
+      "type": "SPEAKING_ACTIVITY",
+      "timestamp": 22000,
+      "data": {
+        "participantId": "p1",
+        "isSpeaking": false
+      }
+    }
+  ]
+}
